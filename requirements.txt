@@ -2,6 +2,7 @@ flask
 gunicorn
 opencv-python-headless
 numpy
-face_recognition
-cmake
+pillow
+click
 dlib-bin
+face_recognition_models
